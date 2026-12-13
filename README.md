@@ -6,6 +6,7 @@ Static, responsive website for TriPylon Touch and business offerings. Each HTML 
 
 - `index.html` — TriPylon Touch landing page
 - `touch.html` — TriPylon Touch product details
+- `hsm-lite.html` — TriPylon HSM Lite product page, specifications and integrations
 - `business.html` — business HSM and SDK page
 - `whitelabel.html` — White Label hardware wallet page
 - `nucleo.html` — Nucleo OS architecture page
@@ -23,3 +24,7 @@ Serve this directory with any static HTTP server, then open `index.html` at the 
 ## Publishing
 
 Deploy the repository root as a static site. There is no build command and no output directory. The production URL in the page metadata is `https://tripylon.io/`.
+
+## HSM Lite product photo
+
+`hsm-lite.html` reserves a hero `<figure class="photo">` for the device photo. Replace the `.photo-space` placeholder with an `<img>` using descriptive alt text and explicit dimensions, keep the caption, and add responsive image styles. No product image is referenced until a real photo is available.
