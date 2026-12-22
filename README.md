@@ -27,4 +27,4 @@ Deploy the repository root as a static site. There is no build command and no ou
 
 ## HSM Lite product photo
 
-`hsm-lite.html` reserves a hero `<figure class="photo">` for the device photo. Replace the `.photo-space` placeholder with an `<img>` using descriptive alt text and explicit dimensions, keep the caption, and add responsive image styles. No product image is referenced until a real photo is available.
+The HSM Lite page uses `assets/images/hsm-lite.webp` and a 640-pixel WebP variant for smaller screens. If you replace them, update the image dimensions and `srcset` in `hsm-lite.html`. The full-size image also appears in social previews.
